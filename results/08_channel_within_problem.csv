@@ -1,0 +1,10 @@
+complaint_type,channel,closed_requests,avg_hours
+Heat/Hot Water,MOBILE,58949,39.3
+Heat/Hot Water,PHONE,98470,42.3
+Heat/Hot Water,ONLINE,156926,43.4
+Illegal Parking,ONLINE,242864,2.9
+Illegal Parking,MOBILE,265527,3.2
+Illegal Parking,PHONE,67486,3.5
+Noise - Residential,ONLINE,211209,2.5
+Noise - Residential,PHONE,56667,2.6
+Noise - Residential,MOBILE,191488,4.5

@@ -1,0 +1,16 @@
+complaint_type,fastest_borough_median_h,slowest_borough_median_h,slowest_vs_fastest,slowest_borough,fastest_borough
+Graffiti,15.2,442.2,29.1,QUEENS,STATEN ISLAND
+Maintenance Or Facility,37.4,626.7,16.8,BROOKLYN,STATEN ISLAND
+General Construction/Plumbing,51.5,653.6,12.7,QUEENS,MANHATTAN
+Overgrown Tree/Branches,103.7,769.8,7.4,BRONX,STATEN ISLAND
+Damaged Tree,45.3,295.6,6.5,BROOKLYN,BRONX
+Dead/Dying Tree,171.2,844.6,4.9,STATEN ISLAND,MANHATTAN
+Building/Use,794.7,3536.1,4.4,QUEENS,MANHATTAN
+Missed Collection,46.9,147.3,3.1,BRONX,QUEENS
+Sewer,4.0,12.7,3.1,MANHATTAN,BRONX
+Animal-Abuse,1.2,3.1,2.7,BRONX,MANHATTAN
+Water System,5.9,16.0,2.7,BRONX,MANHATTAN
+Street Condition,23.4,59.8,2.6,BRONX,MANHATTAN
+Electric,117.9,289.2,2.5,MANHATTAN,STATEN ISLAND
+Snow Or Ice,31.6,76.8,2.4,BROOKLYN,MANHATTAN
+Unsanitary Condition,159.5,388.4,2.4,MANHATTAN,STATEN ISLAND

@@ -1,0 +1,9 @@
+data/raw/
+data/*.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.progress.json

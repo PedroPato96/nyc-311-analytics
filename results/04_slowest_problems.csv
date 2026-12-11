@@ -1,0 +1,16 @@
+complaint_type,agency,closed_requests,median_days,p90_days
+Noise - Helicopter,EDC,9474,318.1,356.4
+Taxi Complaint,TLC,7307,130.9,277.7
+Building/Use,DOB,19035,90.3,292.6
+Root/Sewer/Sidewalk Condition,DPR,7450,90.0,258.8
+For Hire Vehicle Complaint,TLC,15613,88.9,247.8
+Smoking Or Vaping,DOHMH,6272,60.0,60.2
+Mobile Food Vendor,DOHMH,4894,60.0,60.4
+Food Establishment,DOHMH,12934,60.0,60.3
+Special Projects Inspection Team (Spit),DOB,3571,30.2,236.1
+Dead/Dying Tree,DPR,8412,23.7,183.9
+Boilers,DOB,3636,14.8,59.3
+Elevator,HPD,22453,14.4,148.4
+Appliance,HPD,22408,14.2,85.3
+Curb Condition,DOT,8069,14.1,47.3
+Illegal Tree Damage,DPR,4945,13.9,119.7
