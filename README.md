@@ -4,6 +4,8 @@ An analysis of every request made to New York City's 311 line in 2025: what peop
 
 Built with **SQL (SQLite)**, **Python (pandas, matplotlib)** and public data from [NYC Open Data](https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9).
 
+**Interactive dashboard:** [NYC 311 service requests, 2025 on Tableau Public](https://public.tableau.com/app/profile/pedro.ricardo7500/viz/NYC311ServiceRequests2025/NYC311servicerequests2025). Filter by borough and channel to see monthly volume, the top problems and how fast each agency closes requests.
+
 ![Median time to close a request, by agency](docs/resolution_by_agency.png)
 
 ---
@@ -79,6 +81,7 @@ scripts/build_db.py       cleans the CSV in chunks and loads it into SQLite, add
 sql/*.sql                 12 queries, one per question (window functions, percentiles, CTEs)
 scripts/run_analysis.py   runs every query, saves results/ and draws the charts in docs/
 results/*.csv             the output of each query, small enough to read on GitHub
+tableau/tableau_311_2025.csv  monthly aggregate (24k rows) behind the Tableau dashboard
 ```
 
 SQL techniques used: medians and 90th percentiles with `ROW_NUMBER() OVER (PARTITION BY ...)`, month-over-month change with `LAG()`, cumulative share with a running `SUM() OVER`, and correlated subqueries to pick the fastest and slowest borough.
@@ -103,7 +106,6 @@ python scripts/run_analysis.py                                        # results/
 
 ## Next steps
 
-- Interactive dashboard in Tableau Public.
 - Repeat the analysis for 2023 and 2024 to separate trends from one-off years.
 - Forecast weekly volume for the heating season.
 
